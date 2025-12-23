@@ -1,0 +1,19 @@
+# backend/requirements.txt
+
+flask
+flask_sqlalchemy
+flask_jwt_extended
+flask_cors
+werkzeug
+redis
+celery
+python-dotenv
+flask
+flask_sqlalchemy
+flask_jwt_extended
+flask_cors
+flask_mail
+redis
+celery
+Flask-Caching
+python-dotenv

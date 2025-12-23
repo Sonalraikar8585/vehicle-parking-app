@@ -1,0 +1,32 @@
+1. move frontend and backend to main folder.
+2. open C:\Users\DELL\Downloads\MailHog_windows_amd64 from taskbar
+3. open backend
+4. python -m venv venv
+5. venv\Scripts\activate
+6. pip install -r requirements.txt
+7. delete the db file 
+8. python create_db.py
+9. python app.py
+10. celery -A celery_app.celery worker --loglevel=info --pool=solo
+11. celery -A celery_app.celery beat --loglevel=info
+12. redis-server.exe
+======================================================================================
+13. open frontend
+14. npm init vue@latest
+15. cd vp
+16. npm install
+17. replace components in vehicle to src.
+18. delete src in vp.
+19. replace full src in vp from vehicle.
+20. delete vehicle folder.
+21.  npm install bootstrap
+22.  npm install vue-router chart.js chartjs-plugin-datalabels
+23. npm run dev
+================================================================================================
+MailHog Inbox	                http://localhost:8025
+Monthly Report Test API  	http://localhost:5000/test/monthly-report
+Vue Frontend (Dev)	        http://localhost:5173
+
+ flask db migrate
+ flask db upgrade
+=========================================================================================================================================
